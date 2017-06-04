@@ -4,13 +4,13 @@
 - [ ] bootstrap.dev.shを作る
 - [ ] HomeのUIをいい感じにする
 - [ ] task/exploreのUIをいい感じにする
-- [ ] migrationファイルを作る (ref: http://qiita.com/shikataka/items/d3fd15f650f85a8ce118)
+- [x] migrationファイルを作る (ref: http://qiita.com/shikataka/items/d3fd15f650f85a8ce118)
 - [x] SignUpできるようにする
   - [ ] プログラム上でUser.nameをUser.user_idに変更する
   - [ ] ユーザーのSignUpに失敗したときの処理を書く
   - [ ] name, passwordなどのインジェクション対策をする
   - [ ] 同じ名前のuser_idのときにエラーを返すようにする
-- [ ] Userテーブルにis_deletedフラグを定義する
+- [x] Userテーブルにis_deletedフラグを定義する
 - [ ] Loginの遷移が失敗したら, いい感じのところに遷移するようにする(reloginか?)
 
 - [x] Task一覧を表示するようにする
