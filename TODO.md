@@ -6,6 +6,7 @@
 - [ ] task/exploreのUIをいい感じにする
 - [x] migrationファイルを作る (ref: http://qiita.com/shikataka/items/d3fd15f650f85a8ce118)
 - [ ] Tableの設定を全てmigrationファイルにまとめる
+  - [ ]created_date, updated_dateを明示的にphpで与えてやるようにする
 - [x] SignUpできるようにする
   - [ ] プログラム上でUser.nameをUser.user_idに変更する
   - [ ] ユーザーのSignUpに失敗したときの処理を書く
