@@ -4,15 +4,10 @@
 - [ ] bootstrap.dev.shを作る
 - [ ] HomeのUIをいい感じにする
 - [ ] task/exploreのUIをいい感じにする
-- [x] migrationファイルを作る (ref: http://qiita.com/shikataka/items/d3fd15f650f85a8ce118)
-- [x] Tableの設定を全てmigrationファイルにまとめる
-  - [ ]created_date, updated_dateを明示的にphpで与えてやるようにする (defaultをnullにする)
 - [x] SignUpできるようにする
   - [ ] プログラム上でUser.nameをUser.user_idに変更する
   - [ ] ユーザーのSignUpに失敗したときの処理を書く
   - [ ] name, passwordなどのインジェクション対策をする
-  - [x] 同じ名前のuser_idのときにエラーを返すようにする(フォームバリデーションでユーザー定義のバリデーションが使えるっぽい, http://codeigniter.jp/user_guide/3/libraries/form_validation.html)
-- [x] Userテーブルにis_deletedフラグを定義する
 - [ ] Loginの遷移が失敗したら, いい感じのところに遷移するようにする(reloginか?)
 
 - [x] Task一覧を表示するようにする
@@ -32,8 +27,6 @@
 - [ ] Taskを検索できるようにする
 
 - [ ] validationのフォーマットを設定する
-
-- [x] プロジェクト名をtaskboardからpomoboardにする
 
 - [ ] データを追加, 変更したときに遷移先でメッセージを表示するようにする
 
