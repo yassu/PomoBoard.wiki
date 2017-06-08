@@ -11,7 +11,7 @@
   - [ ] プログラム上でUser.nameをUser.user_idに変更する
   - [ ] ユーザーのSignUpに失敗したときの処理を書く
   - [ ] name, passwordなどのインジェクション対策をする
-  - [ ] 同じ名前のuser_idのときにエラーを返すようにする
+  - [ ] 同じ名前のuser_idのときにエラーを返すようにする(フォームバリデーションでユーザー定義のバリデーションが使えるっぽい, http://codeigniter.jp/user_guide/3/libraries/form_validation.html)
 - [x] Userテーブルにis_deletedフラグを定義する
 - [ ] Loginの遷移が失敗したら, いい感じのところに遷移するようにする(reloginか?)
 
