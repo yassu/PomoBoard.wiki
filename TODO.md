@@ -33,8 +33,8 @@
 
 - [x] Ankenを作成できるようにする
 - [ ] Taskを作成, 編集するときにAnkenを要請するようにする
-- [ ] Ankenを編集できるようにする
-- [ ] Ankenを削除できるようにする
+- [x] Ankenを編集できるようにする
+- [x] Ankenを削除できるようにする
 - [x] Ankenを検索できるようにする
   - [ ] Created Date, Updated Dateで検索できるようにする
 - [ ] TaskにAnkenを紐付ける
