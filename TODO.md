@@ -38,6 +38,7 @@
 - [x] Ankenを検索できるようにする
   - [ ] Created Date, Updated Dateで検索できるようにする
 - [ ] TaskにAnkenを紐付ける
+- [ ] Task.project_idにnull制約を付ける
 - [ ] TaskでAnkenを表示するようにする
 
 - [ ] 設定で, sqlとcsvを同期できるようにする
