@@ -31,10 +31,11 @@
 
 - [ ] faviconを表示できるようにする
 
-- [ ] Ankenを作成できるようにする
+- [x] Ankenを作成できるようにする
 - [ ] Taskを作成, 編集するときにAnkenを要請するようにする
 - [ ] Ankenの詳細を見れるようにする
 - [ ] Ankenを検索できるようにする
+  - [ ] Created Date, Updated Dateで検索できるようにする
 - [ ] TaskにAnkenを紐付ける
 - [ ] TaskでAnkenを表示するようにする
 
