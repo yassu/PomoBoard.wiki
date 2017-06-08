@@ -34,7 +34,7 @@
 
 - [ ] validationのフォーマットを設定する
 
-- [ ] プロジェクト名をtaskboardからpomoboardにする
+- [x] プロジェクト名をtaskboardからpomoboardにする
 
 - [ ] データを追加, 変更したときに遷移先でメッセージを表示するようにする
 
