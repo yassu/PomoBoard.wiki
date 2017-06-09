@@ -24,16 +24,16 @@
 
 - [x] validationのフォーマットを設定する
 
-- [ ] データを追加, 変更したときに遷移先でメッセージを表示するようにする
+- [x] データを追加, 変更したときに遷移先でメッセージを表示するようにする
   - [x] sign upが成功したタイミング
   - [x] sign inが成功したタイミング
   - [x] sign inが失敗したタイミング
   - [x] Taskを作成した後のタイミング
   - [x] Taskを編集した後のタイミング
   - [x] Taskを削除した後のタイミング
-  - [ ] Projectを作成した後のタイミング
-  - [ ] Projectを編集した後のタイミング
-  - [ ] Projectを削除した後のタイミング
+  - [x] Projectを作成した後のタイミング
+  - [x] Projectを編集した後のタイミング
+  - [x] Projectを削除した後のタイミング
 
 - [x] CodeIgniterでurlにindex.phpを表示させないようにする (ref: http://unsolublesugar.com/20140906/151747/)
 - [ ] SSL化する (http://hamamuratakuo.blog61.fc2.com/blog-entry-284.html)
