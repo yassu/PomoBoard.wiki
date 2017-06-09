@@ -38,6 +38,9 @@
 
 - [ ] 凡庸的なModel, helperなどをautoloadするようにする
 
+- [ ] Taskを削除するときにconfirmationが出るようにする
+- [ ] Projectを削除するときにconfirmationが出るようにする
+
 - [ ] faviconを表示できるようにする
 
 - [x] Ankenを検索できるようにする
