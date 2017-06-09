@@ -24,7 +24,7 @@
 
 - [ ] データを追加, 変更したときに遷移先でメッセージを表示するようにする
 
-- [ ] CodeIgniterでurlにindex.phpを表示させないようにする (ref: http://unsolublesugar.com/20140906/151747/)
+- [x] CodeIgniterでurlにindex.phpを表示させないようにする (ref: http://unsolublesugar.com/20140906/151747/)
 - [ ] SSL化する (http://hamamuratakuo.blog61.fc2.com/blog-entry-284.html)
 
 - [ ] faviconを表示できるようにする
