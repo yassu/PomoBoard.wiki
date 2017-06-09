@@ -45,6 +45,8 @@
 
 - [ ] faviconを表示できるようにする
 
+- [ ] Exploreで 要素の検索に order by updated_date desc する
+
 - [x] Ankenを検索できるようにする
   - [ ] Created Date, Updated Dateで検索できるようにする
 - [ ] TaskにAnkenを紐付ける
