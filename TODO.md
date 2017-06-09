@@ -27,6 +27,8 @@
 - [x] CodeIgniterでurlにindex.phpを表示させないようにする (ref: http://unsolublesugar.com/20140906/151747/)
 - [ ] SSL化する (http://hamamuratakuo.blog61.fc2.com/blog-entry-284.html)
 
+- [ ] 凡庸的なModel, helperなどをautoloadするようにする
+
 - [ ] faviconを表示できるようにする
 
 - [x] Ankenを検索できるようにする
