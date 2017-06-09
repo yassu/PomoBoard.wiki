@@ -10,6 +10,8 @@
   - [ ] name, passwordなどのインジェクション対策をする
 - [ ] Loginの遷移が失敗したら, いい感じのところに遷移するようにする(reloginか?)
 
+- [ ] タイトルをheader.phpで出力するようにする
+
 - [x] Task一覧を表示するようにする
   - [ ] updated_dateで検索できるようにする
   - [ ] created_dateで検索できるようにする
