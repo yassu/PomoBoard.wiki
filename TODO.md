@@ -6,7 +6,7 @@
 - [ ] task/exploreのUIをいい感じにする
 - [x] SignUpできるようにする
   - [ ] プログラム上でUser.nameをUser.user_idに変更する
-  - [ ] ユーザーのSignUpに失敗したときの処理を書く
+  - [x] ユーザーのSignUpに失敗したときの処理を書く
   - [ ] name, passwordなどのインジェクション対策をする
 - [ ] Loginの遷移が失敗したら, いい感じのところに遷移するようにする(reloginか?)
 
